@@ -1,0 +1,7 @@
+# The page has a dark background, so the text must stay light in every browser.
+[theme]
+base = "dark"
+primaryColor = "#810B38"
+backgroundColor = "#0c0709"
+secondaryBackgroundColor = "#1f1216"
+textColor = "#F1E2D1"
