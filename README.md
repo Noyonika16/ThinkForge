@@ -17,6 +17,8 @@ Question
 The two agents share one loop, `run_agent` in `agents.py`: the model picks a tool, sees the result, and picks again until it answers. Their tools are web search (Tavily) and, in Deep Research Mode, academic papers (OpenAlex). The writer is a single AI request, not an agent.
 
 The searches are limited to 4 for research and 2 for fact checking. A report usually needs 4 to 6 AI requests. Pages are read in parallel.
+![Uploading image.png…]()
+
 
 ## ⚡ Features
 
